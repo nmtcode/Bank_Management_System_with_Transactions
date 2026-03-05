@@ -1,0 +1,6 @@
+﻿  Bank_Management_System_with_Transactions.cpp
+C:\Users\Elite\source\repos\Bank_Management_System_with_Transactions\Bank_Management_System_with_Transactions.cpp(35,33): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+C:\Users\Elite\source\repos\Bank_Management_System_with_Transactions\Bank_Management_System_with_Transactions.cpp(453): warning C4715: 'DeleteClientByAccountNumber': not all control paths return a value
+C:\Users\Elite\source\repos\Bank_Management_System_with_Transactions\Bank_Management_System_with_Transactions.cpp(493): warning C4715: 'UpdateClientByAccountNumber': not all control paths return a value
+C:\Users\Elite\source\repos\Bank_Management_System_with_Transactions\Bank_Management_System_with_Transactions.cpp(524): warning C4715: 'DepositBalanceToClientByAccountNumber': not all control paths return a value
+  Bank_Management_System_with_Transactions.vcxproj -> C:\Users\Elite\source\repos\Bank_Management_System_with_Transactions\Debug\Bank_Management_System_with_Transactions.exe

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29728.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Bank_Management_System_with_Transactions", "Bank_Management_System_with_Transactions.vcxproj", "{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Debug|x64.ActiveCfg = Debug|x64
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Debug|x64.Build.0 = Debug|x64
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Debug|x86.ActiveCfg = Debug|Win32
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Debug|x86.Build.0 = Debug|Win32
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Release|x64.ActiveCfg = Release|x64
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Release|x64.Build.0 = Release|x64
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Release|x86.ActiveCfg = Release|Win32
+		{86107D68-1AD4-40C5-8DB6-22A2A2BD09D4}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56961173-A258-4D5D-8C1D-CC3E6CB4CAC1}
+	EndGlobalSection
+EndGlobal
